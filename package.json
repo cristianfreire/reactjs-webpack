@@ -19,5 +19,8 @@
     "react": "^15.4.2",
     "react-dom": "^15.4.2",
     "semistandard": "^14.2.0"
+  },
+  "overrides": {
+    "websocket-driver": "0.8.3"
   }
 }
